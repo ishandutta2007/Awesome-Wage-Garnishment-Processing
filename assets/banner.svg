@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Dynamic Background Layer (behind text) -->
+  <g opacity="0.25">
+    <path d="M 0 220 Q 300 160 600 220 T 1200 200" fill="none" stroke="url(#flowGrad)" stroke-width="2">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 0 220 Q 300 160 600 220 T 1200 200;
+                M 0 200 Q 300 250 600 190 T 1200 220;
+                M 0 220 Q 300 160 600 220 T 1200 200"/>
+    </path>
+    <path d="M 0 250 Q 350 200 700 250 T 1200 230" fill="none" stroke="url(#flowGrad)" stroke-width="1.5">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M 0 250 Q 350 200 700 250 T 1200 230;
+                M 0 230 Q 350 270 700 210 T 1200 250;
+                M 0 250 Q 350 200 700 250 T 1200 230"/>
+    </path>
+  </g>
+
+  <!-- Subtle Animated Floating Nodes in Background -->
+  <g opacity="0.2">
+    <circle cx="140" cy="70" r="6" fill="#38bdf8">
+      <animate attributeName="cy" values="70;55;70" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="80" r="8" fill="#818cf8">
+      <animate attributeName="cy" values="80;95;80" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="230" r="5" fill="#c084fc">
+      <animate attributeName="cy" values="230;215;230" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always unobstructed) -->
+  <rect x="60" y="65" width="1080" height="170" rx="12" fill="#0f172a" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+  <rect x="60" y="65" width="6" height="170" rx="3" fill="url(#accentGrad)"/>
+
+  <text x="95" y="135" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">
+    Awesome Wage Garnishment Processing
+  </text>
+  <text x="95" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
+    Curated List of SaaS Products &amp; Open-Source GitHub Projects
+  </text>
+  <text x="95" y="212" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#38bdf8">
+    Garnishment Calculation • Deduction Administration • Agency Remittance
+  </text>
+</svg>
