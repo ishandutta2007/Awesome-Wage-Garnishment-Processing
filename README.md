@@ -73,25 +73,25 @@ Wage garnishment processing is a specialized sub-segment of the global **HR & Pa
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source ERP and payroll suite; supports configurable salary rules, involuntary/court-ordered deduction structures, and custom Python-based garnishment calculation rules within payroll batches.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP with integrated payroll deduction components that can be configured for recurring wage garnishments, fixed/percentage withholdings, and ledger tracking.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Open-source accounting and payroll-capable platform for small businesses; supports custom deduction line items and vendor/agency payment tracking via payroll add-ons.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Modern open-source HR and payroll system built on Frappe; provides flexible salary components and deduction formulas that can model garnishment limits and order balances.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source HRMS with payroll management, configurable allowance/deduction rules, and employee-level withholding tracking.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HR management system offering employee records, payroll integration hooks, and custom deduction field tracking.
 
-- **[Erpclaw People](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)** [![GitHub stars](https://img.shields.io/badge/stars-0-white?style=social)](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)  
+- **[Erpclaw People](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)** [![GitHub_Stars](https://img.shields.io/badge/stars-0-white?style=social)](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)  
   AI-native ERP HR/payroll module with explicit garnishment actions: `add-garnishment`, `update-garnishment`, `list-garnishments`, and `get-garnishment` support garnishment types, amounts/percentages, order numbers, creditor names, and date ranges. Local SQLite storage with immutable audit trail. **Caveat**: Third-party community project (not official ERPClaw core); maturity, maintenance status, and jurisdictional coverage are unverified.
 
 
